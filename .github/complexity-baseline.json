@@ -1,0 +1,59 @@
+{
+ "clippy::cognitive_complexity | contracts/rust/src/topics/parser.rs | parse": [
+  62
+ ],
+ "ruff C901 | contracts/python/apkaudio_contracts/families.py | topic": [
+  12
+ ],
+ "ruff C901 | contracts/python/apkaudio_contracts/ifc_dxf.py | add_ifc_to_dxf": [
+  24
+ ],
+ "ruff C901 | contracts/python/apkaudio_contracts/ifc_dxf.py | read_ifc_dxf": [
+  15
+ ],
+ "ruff C901 | contracts/python/apkaudio_contracts/ifc_identity.py | apk_identity_for": [
+  11
+ ],
+ "ruff C901 | contracts/python/apkaudio_contracts/ifc_identity.py | problems": [
+  14
+ ],
+ "ruff C901 | contracts/python/apkaudio_contracts/ifc_vocab.py | _index": [
+  11
+ ],
+ "ruff C901 | contracts/python/apkaudio_contracts/ifc_vocab.py | ifc_type_for": [
+  14
+ ],
+ "ruff C901 | contracts/python/apkaudio_contracts/machine_command.py | parse": [
+  24
+ ],
+ "ruff C901 | contracts/python/apkaudio_contracts/spectrum_sweep.py | faults": [
+  17
+ ],
+ "ruff C901 | contracts/python/apkaudio_contracts/trunk.py | _parse_frames_batch": [
+  11
+ ],
+ "ruff C901 | contracts/python/apkaudio_contracts/trunk.py | _rules": [
+  16
+ ],
+ "ruff C901 | contracts/python/apkaudio_contracts/trunk.py | parse_command": [
+  19
+ ],
+ "ruff C901 | contracts/python/apkaudio_contracts/trunk.py | parse_frame_doc": [
+  13
+ ],
+ "ruff C901 | runner/python/apk_plugin_panels.py | observe": [
+  16
+ ],
+ "ruff C901 | runner/python/apk_plugin_panels.py | parse_template": [
+  11
+ ],
+ "ruff C901 | runner/python/apk_plugin_runner/manifest.py | _toml_subset": [
+  12
+ ],
+ "ruff C901 | runner/python/apk_plugin_runner/serving.py | serve": [
+  19
+ ],
+ "ruff C901 | runner/python/check-api-shape.py | main": [
+  12
+ ]
+}
