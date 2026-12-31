@@ -83,7 +83,7 @@
 //! `{prefix}/presence_topic` = the Discovery topic, and beside it the
 //! sighting's identity, one leaf each — [`IDENTITY_LEAVES`]. The runner keeps
 //! identity because most hunters write theirs unretained, restated on a
-//! clock, and a reader of the retained tree alone (NetBox's drain, the
+//! clock, and a reader of the retained tree alone (the
 //! manager's `discover`) would otherwise find a link and nothing to register.
 //! Every leaf is written when it changes, never per sighting, and all of it
 //! is under `Device/`, which the capture refuses, so it costs the database

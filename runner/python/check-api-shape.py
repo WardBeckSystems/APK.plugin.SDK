@@ -73,7 +73,7 @@ PLUGINS = os.path.normpath(os.path.join(HERE, "..", "..", "..", "..", "PLUGINS")
 
 def plugin_config(src: str):
     """The plugin's config.ini: SRC/config.ini, else the first one in a crate
-    folder under SRC (Discovery.AppleTV/, apkaudio-netbox/), never under target/."""
+    folder under SRC (Discovery.AppleTV/, apkaudio-netgear/), never under target/."""
     direct = os.path.join(src, "config.ini")
     if os.path.isfile(direct):
         return direct

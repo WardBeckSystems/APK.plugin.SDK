@@ -14,7 +14,7 @@
 # TWO SHAPES, because the network decides where the broker is:
 #   plugin-host    network_mode: host — everything that hunts the LAN
 #                  (multicast, mDNS, AF_PACKET). 127.0.0.1 IS the host's broker.
-#   plugin-bridge  the default bridge — switch/NetBox agents that only make
+#   plugin-bridge  the default bridge — switch agents that only make
 #                  unicast calls. 127.0.0.1 is the container itself there, so the
 #                  broker is reached through host.docker.internal.
 

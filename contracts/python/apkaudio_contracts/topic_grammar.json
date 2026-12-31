@@ -216,8 +216,7 @@
       "producer": "PODS/POD.THICK/DISCOVERY.Engine/SRC/RUNNER/src/presence",
       "consumers": [
         "discovered-tab",
-        "Server:Discovery:NMOS/bridge",
-        "apkaudio-netbox sync"
+        "Server:Discovery:NMOS/bridge"
       ]
     },
     "discoveryRecord": {
